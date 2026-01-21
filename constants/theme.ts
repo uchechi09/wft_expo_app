@@ -5,25 +5,33 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#2196F3'; // Vibrant blue
+const tintColorDark = '#64B5F6'; // Lighter blue for dark mode
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: '#1A1A1A',
+    background: '#FFFFFF',
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: '#5C6B7A',
+    tabIconDefault: '#90A4AE',
     tabIconSelected: tintColorLight,
+    card: '#F5F9FF', // Very light blue tint
+    accent: '#2196F3', // Primary blue
+    secondaryText: '#5C6B7A',
+    surface: 'rgba(33, 150, 243, 0.05)', // Light blue overlay
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    text: '#FFFFFF',
+    background: '#0D1B2A', // Deep blue-black
     tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
+    icon: '#B0BEC5',
+    tabIconDefault: '#78909C',
     tabIconSelected: tintColorDark,
+    card: '#1B263B', // Dark blue card
+    accent: '#64B5F6', // Light blue accent
+    secondaryText: '#B0BEC5',
+    surface: 'rgba(100, 181, 246, 0.08)', // Blue overlay for glassmorphism
   },
 };
 
